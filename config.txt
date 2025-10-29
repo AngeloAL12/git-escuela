@@ -1,0 +1,20 @@
+Configuración del proyecto
+========================
+
+Archivos importantes:
+- README.md: Documentación principal
+- fibonacci.js: Código principal de Fibonacci
+- study-notes.md: Notas de estudio
+
+Comandos Git utilizados:
+- git init
+- git add .
+- git commit -m "mensaje"
+- git branch nombre-rama
+- git checkout nombre-rama
+- git merge rama
+
+Notas adicionales:
+- Recordar hacer commits frecuentes
+- Usar mensajes descriptivos
+- Probar el código antes de cada commit
