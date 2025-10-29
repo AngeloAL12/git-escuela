@@ -1,0 +1,19 @@
+Experimentos en la rama Orange
+=============================
+
+Fecha: 29 de octubre, 2025
+
+Experimentos realizados:
+1. Configuración de tema naranja
+2. Pruebas de colores
+3. Configuraciones CSS
+
+Resultados:
+- El tema naranja funciona correctamente
+- Los colores se ven bien en pantalla
+- Falta optimizar para dispositivos móviles
+
+Próximos pasos:
+- Mejorar la accesibilidad
+- Añadir más variaciones de color
+- Crear modo oscuro naranja
