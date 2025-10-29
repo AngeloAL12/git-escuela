@@ -5,3 +5,16 @@ Learning about:
 - Branches
 - Commits
 - Merging
+- Conflict resolution
+- Remote repositories
+
+Progress made:
+- Created multiple branches successfully
+- Implemented Fibonacci algorithm
+- Added comprehensive testing
+- Improved code documentation
+
+Next steps:
+- Practice merging branches
+- Learn about rebasing
+- Set up remote repository
