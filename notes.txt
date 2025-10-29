@@ -1,0 +1,7 @@
+Git Practice Notes
+==================
+
+Learning about:
+- Branches
+- Commits
+- Merging
